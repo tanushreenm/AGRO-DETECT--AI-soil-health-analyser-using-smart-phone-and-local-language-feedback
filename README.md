@@ -1,0 +1,2 @@
+# AGRO-DETECT--AI-soil-health-analyser-using-smart-phone-and-local-language-feedback
+AI Soil Health Analyzer is a mobile tool that helps farmers assess soil quality using images and data. It delivers instant feedback in local languages, making agronomy accessible and actionable. Designed for usability and relevance, it bridges tech and tradition to support smarter, sustainable farming—right from the field
